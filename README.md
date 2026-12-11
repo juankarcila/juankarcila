@@ -21,25 +21,25 @@ Bogota, Colombia (UTC-5, full US Eastern overlap) | [studiodigital.co](https://s
 
 ---
 
-## Featured Engineering Portfolio
+## Featured Engineering Portfolio (6 Verified Repositories)
 
-| Repository | Stack | Focus | Status |
-| :--- | :--- | :--- | :--- |
+| Repository | Stack | Focus | CI Status |
+| :--- | :--- | :--- | :---: |
 | [wp-edge-static-cache](https://github.com/juankarcila/wp-edge-static-cache) | PHP 8.2+, PSR-4, WP-CLI, PHPUnit | Sub-50 ms `advanced-cache.php` drop-in, UTM/`gclid`/`fbclid` normalization, N-language isolation, WooCommerce bypass, atomic GZIP writes, security headers, sitemap pre-warmer | [![CI](https://github.com/juankarcila/wp-edge-static-cache/actions/workflows/ci.yml/badge.svg)](https://github.com/juankarcila/wp-edge-static-cache/actions/workflows/ci.yml) |
 | [wp-forms-ia-psr4](https://github.com/juankarcila/wp-forms-ia-psr4) | PHP 8.2+, PSR-4, OpenSSL, PHPUnit | Frictionless zero-CAPTCHA anti-spam shield (HMAC time-trap, honeypot, rate limiter), AES-256-GCM secret encryption, SSRF-safe domain enrichment, async queues, AI lead scoring, SQL telemetry | [![CI](https://github.com/juankarcila/wp-forms-ia-psr4/actions/workflows/ci.yml/badge.svg)](https://github.com/juankarcila/wp-forms-ia-psr4/actions/workflows/ci.yml) |
 | [wp-aeo-jsonld-toolkit](https://github.com/juankarcila/wp-aeo-jsonld-toolkit) | PHP 8.2+, Python 3.11, PHPUnit, pytest | Modular Entity JSON-LD `@graph`, dynamic `/llms.txt` & `/llms-full.txt`, AI crawler `robots.txt` rules, bidirectional `hreflang` (head & Rank Math XML sitemaps), plus deterministic WPO/AEO CLI auditor | [![CI](https://github.com/juankarcila/wp-aeo-jsonld-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/juankarcila/wp-aeo-jsonld-toolkit/actions/workflows/ci.yml) |
-| `php-native-pdf14-compiler` | PHP 8.2+, Binary I/O, PHPUnit | Dependency-free raw `%PDF-1.4` binary document compiler with cross-reference table and layout primitives | Wave 2 (Scheduled) |
-| `streaming-xml-lms-migrator` | Python 3.11, PHP 8.2+, WP-CLI, JWT | Constant-memory XML/SAX streaming ETL migrator, REST/JWT sync, and resilient Rclone/Vimeo media pipeline | Wave 2 (Scheduled) |
-| `ga4-encrypted-telemetry-dashboard` | PHP 8.2+, GA4 API, AES-256-GCM | Encrypted live GA4 analytics reporting portal with authenticated token protection and caching | Wave 2 (Scheduled) |
+| [php-native-pdf14-compiler](https://github.com/juankarcila/php-native-pdf14-compiler) | PHP 8.2+, PSR-4, Binary I/O, PHPUnit | Zero-dependency raw `%PDF-1.4` binary compiler with auto-pagination, WinAnsiEncoding transliteration, Standard-14 fonts, FlateDecode compression, and byte-accurate `xref` tables | [![CI](https://github.com/juankarcila/php-native-pdf14-compiler/actions/workflows/ci.yml/badge.svg)](https://github.com/juankarcila/php-native-pdf14-compiler/actions/workflows/ci.yml) |
+| [streaming-xml-lms-migrator](https://github.com/juankarcila/streaming-xml-lms-migrator) | PHP 8.2+, Python 3.11, WP-CLI, JWT, pytest | Constant-memory `XMLReader` & Python SAX streaming ETL migrator (`--dry-run`/`--apply`), HS256 REST JWT auth, and resilient chunked Rclone/Vimeo media archival pipeline | [![CI](https://github.com/juankarcila/streaming-xml-lms-migrator/actions/workflows/ci.yml/badge.svg)](https://github.com/juankarcila/streaming-xml-lms-migrator/actions/workflows/ci.yml) |
+| [ga4-encrypted-telemetry-dashboard](https://github.com/juankarcila/ga4-encrypted-telemetry-dashboard) | TypeScript 5.7, Node 22+, `node:sqlite`, AES-256-GCM | Multi-tenant GA4 telemetry core with zero runtime npm deps: AES-256-GCM credential vault, RS256 Service Account JWT signing, SSRF guard, and automated bot/self-referral attribution diagnostics | [![CI](https://github.com/juankarcila/ga4-encrypted-telemetry-dashboard/actions/workflows/ci.yml/badge.svg)](https://github.com/juankarcila/ga4-encrypted-telemetry-dashboard/actions/workflows/ci.yml) |
 
 ---
 
 ## Core Technical Architecture
 
 - **WordPress & PHP 8.2+ Backend:** Strict OOP/PSR-4 plugins, Composer, PHPUnit, WordPress Core hooks, Custom Post Types, REST API (`/wp-json/`), JWT, WP-Cron, WP-CLI, WooCommerce transactional optimization, MySQL/MariaDB indexing (`utf8mb4`).
-- **Web Performance (WPO) & Front-End:** Drop-in static disk caching (`advanced-cache.php`), Core Web Vitals engineering (`LCP`, `INP`, `CLS`), semantic HTML5, modern CSS / Tailwind JIT (`< 25 KB`), Vanilla ES6+, WCAG AA accessibility.
-- **Technical SEO & AEO/GEO:** Rank Math Pro & MCP automation, Entity JSON-LD knowledge graphs linked to Wikidata, `/llms.txt`, `hreflang` XML sitemaps, GA4, GTM Server-Side, Meta CAPI.
-- **Infrastructure, Security & Automation:** Hardened Linux VPS (Nginx FastCGI, PHP-FPM, Redis, Cloudflare WAF, Fail2Ban, HSTS/CSP), Python 3 ETL/auditing pipelines, LLM API & MCP workflow engineering.
+- **Web Performance (WPO) & Front-End:** Drop-in static disk caching (`advanced-cache.php`), Core Web Vitals engineering (`LCP`, `INP`, `CLS`), semantic HTML5, modern CSS / Tailwind JIT (`< 25 KB`), TypeScript / Vanilla ES6+, WCAG AA accessibility.
+- **Technical SEO, Analytics & AEO/GEO:** Rank Math Pro & MCP automation, Entity JSON-LD knowledge graphs linked to Wikidata, `/llms.txt`, `hreflang` XML sitemaps, GA4 Data API, GTM Server-Side, Meta CAPI.
+- **Infrastructure, Security & Automation:** Hardened Linux VPS (Nginx FastCGI, PHP-FPM, Redis, Cloudflare WAF, Fail2Ban, HSTS/CSP), AES-256-GCM credential vaults, Python 3 ETL/auditing pipelines, LLM API & MCP workflow engineering.
 
 ---
 
