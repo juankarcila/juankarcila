@@ -15,7 +15,7 @@ Bogota, Colombia (UTC-5, full US Eastern overlap) | [studiodigital.co](https://s
 | **TTFB (Cache HIT)** | **`< 50 ms`** | Custom `advanced-cache.php` drop-in with GZIP and marketing query normalization (0 SQL queries) |
 | **Mobile Core Web Vitals** | **`95+` PageSpeed / `< 1.2 s` LCP** | Bespoke PHP 8.2+ & JIT CSS architectures replacing heavy page builders |
 | **Live Environments** | **`40+` Production Sites** | Corporate, healthcare, hospitality, LMS, and WooCommerce platforms |
-| **LMS Concurrency** | **`1,200+` Concurrent Students** | Multi-site WordPress & Tutor LMS ecosystem sustained at `99.5%+` uptime |
+| **LMS Scale** | **`1,200+` Active Students** | Multi-site WordPress & Tutor LMS ecosystem sustained at `99.5%+` uptime |
 | **Data Migrations** | **`11,000+` Records Migrated** | Memory-safe streaming XML/SAX parsers and WP-CLI pipelines into indexed MySQL schemas |
 | **Media Pipelines** | **`28+ TB` Automated Sync** | Multi-cloud Python 3, Rclone, and Vimeo API cataloging with retry and quota controls |
 
